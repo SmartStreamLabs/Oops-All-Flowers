@@ -1,0 +1,8 @@
+{
+  "oopsallflowers.configuration.title": "Oops All Flowers Config",
+  "oopsallflowers.configuration.section.oopsallflowers-common.toml": "Oops All Flowers Config",
+  "oopsallflowers.configuration.section.oopsallflowers-common.toml.title": "Oops All Flowers Config",
+  "oopsallflowers.configuration.replaceablePlants": "Replaceable Plants",
+  "oopsallflowers.configuration.allowTagFallback": "Allow Tag Fallback",
+  "oopsallflowers.configuration.allowModdedPlants": "Allow Modded Plants"
+}
